@@ -35,7 +35,7 @@
         <p class="text-secondary mb-0">Hinzufügen • Löschen • optional Bearbeiten</p>
     </div>
 
-    <a href="/movies" class="btn btn-outline-light btn-sm">Zur Kundenseite</a>
+    <a href="/" class="btn btn-outline-light btn-sm">Zur Kundenseite</a>
 </header>
 
 <div class="row g-4">
@@ -46,7 +46,7 @@
 
             <h5 class="mb-3">Neuen Eintrag hinzufügen</h5>
 
-            <form method="post" action="/movies/admin/add" th:object="${newMovie}">
+            <form method="post" action="/admin/add" th:object="${newMovie}">
 
                 <div class="mb-2">
                     <label class="form-label">Titel</label>
@@ -135,7 +135,7 @@
                     <td>
 
                         <!-- Löschen -->
-                        <form th:action="@{'/movies/admin/delete/' + ${movie.id}}"
+                        <form th:action="@{'/admin/delete/' + ${movie.id}}"
                               method="post"
                               style="display:inline-block">
                             <button class="btn btn-sm btn-danger">Löschen</button>
