@@ -81,13 +81,13 @@ public class MovieHtmlController {
     @PostMapping("/admin/add")
     public String addMovie(@ModelAttribute Movie movie) {
         service.save(movie);
-        return "redirect:/movies/admin";
+        return "redirect:/admin";
     }
 
     @PostMapping("/admin/delete/{id}")
     public String deleteMovie(@PathVariable Long id) {
         service.delete(id);
-        return "redirect:/movies/admin";
+        return "redirect:/admin";
     }
 
     @PostMapping("/{id}/next-status")
