@@ -103,4 +103,18 @@ public class MovieHtmlController {
         service.save(m);
         return "redirect:/movies";
     }
+
+    @GetMapping("/admin/edit/{id}")
+    public String editMovie(@PathVariable Long id, Model model) {
+        Movie movie = service.getById(id);
+        model.addAttribute("movie", movie);
+        return "movies/admin-bearbeiten";
+    }
+
+    @PostMapping("/admin/update/{id}")
+    public String updateMovie(@PathVariable Long id, @ModelAttribute Movie movie) {
+        movie.setId(id); // sicherstellen, dass ID gesetzt bleibt
+        service.save(movie);
+        return "redirect:/admin";
+    }
 }
