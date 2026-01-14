@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin – Movies</title>
+
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0b0c0f;
+            color: #fff;
+        }
+        .card-dark {
+            background: #141518;
+            border-radius: 14px;
+        }
+        .poster {
+            width: 90px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body class="container py-4">
+
+<header class="mb-4 d-flex justify-content-between align-items-center">
+    <div>
+        <h1 class="fw-bold">🛠️ Admin – Movies & Series</h1>
+        <p class="text-secondary mb-0">Hinzufügen • Löschen • optional Bearbeiten</p>
+    </div>
+
+    <a href="/movies" class="btn btn-outline-light btn-sm">Zur Kundenseite</a>
+</header>
+
+<div class="row g-4">
+
+    <!-- ➕ Formular: neuen Film/Serie anlegen -->
+    <div class="col-lg-4">
+        <div class="card card-dark p-3">
+
+            <h5 class="mb-3">Neuen Eintrag hinzufügen</h5>
+
+            <form method="post" action="/movies/admin/add" th:object="${newMovie}">
+
+                <div class="mb-2">
+                    <label class="form-label">Titel</label>
+                    <input class="form-control" th:field="*{title}" required>
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label">Typ</label>
+                    <select class="form-select" th:field="*{type}" required>
+                        <option value="MOVIE">Film</option>
+                        <option value="SERIES">Serie</option>
+                    </select>
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label">Genre</label>
+                    <input class="form-control" th:field="*{genre}">
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label">Erscheinungsjahr</label>
+                    <input class="form-control" type="number" th:field="*{releaseYear}">
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label">Beschreibung</label>
+                    <textarea class="form-control" rows="3" th:field="*{description}"></textarea>
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label">Poster URL</label>
+                    <input class="form-control" th:field="*{posterUrl}">
+                </div>
+
+                <div class="mb-2">
+                    <label class="form-label">Status</label>
+                    <select class="form-select" th:field="*{status}">
+                        <option value="WATCHLIST">Watchlist</option>
+                        <option value="WATCHING">Watching</option>
+                        <option value="FINISHED">Finished</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Rating (optional)</label>
+                    <input class="form-control" type="number" step="0.1" min="0" max="5" th:field="*{rating}">
+                </div>
+
+                <button class="btn btn-success w-100">Speichern</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 📋 Liste aller Filme/Serien -->
+    <div class="col-lg-8">
+        <div class="card card-dark p-3">
+
+            <h5 class="mb-3">Datenbankeinträge</h5>
+
+            <table class="table table-dark table-striped align-middle">
+                <thead>
+                <tr>
+                    <th>Poster</th>
+                    <th>Titel</th>
+                    <th>Typ</th>
+                    <th>Status</th>
+                    <th>Aktionen</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr th:each="movie : ${movies}">
+
+                    <td>
+                        <img class="poster"
+                             th:src="${movie.posterUrl}"
+                             onerror="this.src='https://via.placeholder.com/120x180?text=No+Image'">
+                    </td>
+
+                    <td th:text="${movie.title}">Title</td>
+
+                    <td th:text="${movie.type}">Type</td>
+
+                    <td th:text="${movie.status}">Status</td>
+
+                    <td>
+
+                        <!-- Löschen -->
+                        <form th:action="@{'/movies/admin/delete/' + ${movie.id}}"
+                              method="post"
+                              style="display:inline-block">
+                            <button class="btn btn-sm btn-danger">Löschen</button>
+                        </form>
+
+                        <!-- Optional: Bearbeiten-Seite -->
+                        <a th:href="@{'/movies/' + ${movie.id}}"
+                           class="btn btn-sm btn-outline-light ms-1">
+                            Anzeigen/Bearbeiten
+                        </a>
+
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

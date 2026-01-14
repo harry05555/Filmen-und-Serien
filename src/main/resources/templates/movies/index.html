@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Movies & Series</title>
+
+    <!-- Bootstrap CDN (einfach & schnell) -->
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0b0c0f;
+            color: #fff;
+        }
+        .movie-card {
+            background: #141518;
+            border-radius: 12px;
+            padding: 12px;
+            transition: transform .15s;
+            height: 100%;
+        }
+        .movie-card:hover {
+            transform: scale(1.02);
+        }
+        .poster {
+            width: 100%;
+            border-radius: 10px;
+            height: 260px;
+            object-fit: cover;
+        }
+        .badge-status {
+            font-size: .75rem;
+        }
+    </style>
+</head>
+
+<body class="container py-4">
+
+<header class="mb-4">
+    <h1 class="fw-bold">🎬 Movie Watchlist</h1>
+    <p class="text-secondary">Watchlist → Watching → Finished</p>
+</header>
+
+<!-- 🔍 SEARCH + STATUS FILTER -->
+<div class="row mb-4">
+    <div class="col-md-6">
+        <form method="get" action="/movies">
+            <input name="search"
+                   class="form-control"
+                   placeholder="🔍 Titel suchen..."
+                   th:value="${param.search}">
+        </form>
+    </div>
+
+    <div class="col-md-6 text-end">
+        <a href="/" class="btn btn-outline-light btn-sm">All</a>
+        <a href="/status/WATCHLIST" class="btn btn-outline-warning btn-sm">Watchlist</a>
+        <a href="/status/WATCHING" class="btn btn-outline-info btn-sm">Watching</a>
+        <a href="/status/FINISHED" class="btn btn-outline-success btn-sm">Finished</a>
+    </div>
+</div>
+
+<!-- 🎥 MOVIE GRID -->
+<div class="row g-3" th:if="${movies != null}">
+    <div class="col-sm-6 col-md-4 col-lg-3"
+         th:each="movie : ${movies}">
+        <div class="movie-card">
+
+            <!-- Poster -->
+            <img class="poster"
+                 th:src="${movie.posterUrl}"
+                 onerror="this.src='https://via.placeholder.com/400x600?text=No+Image'">
+
+            <!-- Titel -->
+            <h5 class="mt-2" th:text="${movie.title}">Title</h5>
+
+            <!-- Typ + Genre -->
+            <div class="small text-secondary">
+                <span th:text="${movie.type}"></span> •
+                <span th:text="${movie.genre}"></span> •
+                <span th:text="${movie.releaseYear}"></span>
+            </div>
+
+            <!-- Status Badge -->
+            <span class="badge badge-status mt-1"
+                  th:classappend="${condition} ? 'wertWennTrue' : 'wertWennFalse'"
+                  th:text="${movie.status}">
+            </span>
+
+            <!-- ⭐ Rating (optional) -->
+            <div class="mt-2" th:if="${movie.rating != null}">
+                <span th:each="i : ${#numbers.sequence(1,5)}">
+                    <span th:text="${i <= movie.rating} ? '★' : '☆'"></span>
+                </span>
+            </div>
+
+            <!-- Status wechseln -->
+            <form th:action="@{'/movies/' + ${movie.id} + '/next-status'}"
+                  method="post"
+                  class="mt-2">
+                <button class="btn btn-sm btn-outline-light w-100">
+                    Status wechseln
+                </button>
+            </form>
+
+            <!-- Details -->
+            <a class="btn btn-sm btn-outline-secondary mt-2 w-100"
+               th:href="@{'/' + ${movie.id}}">
+                Details ansehen
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

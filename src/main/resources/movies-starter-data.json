@@ -1,0 +1,502 @@
+[
+  {
+    "title": "The Shawshank Redemption",
+    "type": "MOVIE",
+    "genre": "Drama",
+    "releaseYear": 1994,
+    "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Breaking Bad",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2008,
+    "description": "A high school chemistry teacher diagnosed with cancer turns to cooking meth to secure his family's future.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Inception",
+    "type": "MOVIE",
+    "genre": "Sci-Fi",
+    "releaseYear": 2010,
+    "description": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Dark Knight",
+    "type": "MOVIE",
+    "genre": "Action",
+    "releaseYear": 2008,
+    "description": "Batman must accept one of the greatest psychological and physical tests to fight injustice when the Joker wreaks havoc.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Stranger Things",
+    "type": "SERIES",
+    "genre": "Sci-Fi",
+    "releaseYear": 2016,
+    "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments and supernatural forces.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "rating": 4.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Pulp Fiction",
+    "type": "MOVIE",
+    "genre": "Crime",
+    "releaseYear": 1994,
+    "description": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Matrix",
+    "type": "MOVIE",
+    "genre": "Sci-Fi",
+    "releaseYear": 1999,
+    "description": "A hacker discovers that reality as he knows it is a simulation created by machines.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Game of Thrones",
+    "type": "SERIES",
+    "genre": "Fantasy",
+    "releaseYear": 2011,
+    "description": "Nine noble families fight for control of the lands of Westeros while an ancient enemy returns.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/u3bZgnGQ9T01sWNhyveQz0wH0Hl.jpg",
+    "rating": 4.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Forrest Gump",
+    "type": "MOVIE",
+    "genre": "Drama",
+    "releaseYear": 1994,
+    "description": "The presidencies of Kennedy and Johnson unfold through the perspective of a man with an IQ of 75.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Office",
+    "type": "SERIES",
+    "genre": "Comedy",
+    "releaseYear": 2005,
+    "description": "A mockumentary on a group of typical office workers where the workday consists of ego clashes and inappropriate behavior.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qWnJzyZhyy74gjpSjIXWmuk0ifX.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Interstellar",
+    "type": "MOVIE",
+    "genre": "Sci-Fi",
+    "releaseYear": 2014,
+    "description": "A team of explorers travel through a wormhole in space to ensure humanity's survival.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "rating": 4.5,
+    "status": "WATCHLIST"
+  },
+  {
+    "title": "The Godfather",
+    "type": "MOVIE",
+    "genre": "Crime",
+    "releaseYear": 1972,
+    "description": "The aging patriarch of an organized crime dynasty transfers control to his reluctant son.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Friends",
+    "type": "SERIES",
+    "genre": "Comedy",
+    "releaseYear": 1994,
+    "description": "Follows the personal and professional lives of six friends living in Manhattan.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/f496cm9enuEsZkSPzCwnTESEK5s.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Fight Club",
+    "type": "MOVIE",
+    "genre": "Drama",
+    "releaseYear": 1999,
+    "description": "An insomniac office worker and a soap salesman build a global organization to help vent male aggression.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Witcher",
+    "type": "SERIES",
+    "genre": "Fantasy",
+    "releaseYear": 2019,
+    "description": "Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people prove more wicked than beasts.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg",
+    "rating": 4.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "type": "MOVIE",
+    "genre": "Fantasy",
+    "releaseYear": 2001,
+    "description": "A meek Hobbit and companions set out to destroy a powerful ring that could enable evil to conquer the world.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Mandalorian",
+    "type": "SERIES",
+    "genre": "Sci-Fi",
+    "releaseYear": 2019,
+    "description": "A lone bounty hunter in the outer reaches of the galaxy protects a mysterious child.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+    "rating": 4.5,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Parasite",
+    "type": "MOVIE",
+    "genre": "Thriller",
+    "releaseYear": 2019,
+    "description": "Greed and class discrimination threaten the symbiotic relationship between a wealthy family and poor family.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Black Mirror",
+    "type": "SERIES",
+    "genre": "Sci-Fi",
+    "releaseYear": 2011,
+    "description": "An anthology series exploring a twisted, high-tech near-future where humanity's greatest innovations collide.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5UaYsGZOFhjFDwQh6GuLjjA1WlF.jpg",
+    "rating": 4.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Avengers: Endgame",
+    "type": "MOVIE",
+    "genre": "Action",
+    "releaseYear": 2019,
+    "description": "After Thanos' devastating snap, the Avengers assemble once more to reverse his actions and restore balance.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Peaky Blinders",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2013,
+    "description": "A gangster family epic set in Birmingham, England after WWI, centering on a gang who sew razor blades in their caps.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+    "rating": 4.5,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Goodfellas",
+    "type": "MOVIE",
+    "genre": "Crime",
+    "releaseYear": 1990,
+    "description": "The story of Henry Hill and his life in the mob, covering his relationship with his wife and his partners.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/aKuFiU82s5ISJpGZp7YkIr3kCUd.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Sherlock",
+    "type": "SERIES",
+    "genre": "Mystery",
+    "releaseYear": 2010,
+    "description": "A modern update of the classic Sherlock Holmes stories, set in 21st-century London.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "type": "MOVIE",
+    "genre": "Thriller",
+    "releaseYear": 1991,
+    "description": "A young FBI cadet must receive help from an incarcerated cannibal killer to catch another serial killer.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Crown",
+    "type": "SERIES",
+    "genre": "Drama",
+    "releaseYear": 2016,
+    "description": "Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the 20th century.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg",
+    "rating": 4.0,
+    "status": "WATCHLIST"
+  },
+  {
+    "title": "Gladiator",
+    "type": "MOVIE",
+    "genre": "Action",
+    "releaseYear": 2000,
+    "description": "A former Roman general sets out to exact vengeance against the corrupt emperor who murdered his family.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Westworld",
+    "type": "SERIES",
+    "genre": "Sci-Fi",
+    "releaseYear": 2016,
+    "description": "Set at the intersection of the near future and the reimagined past, explore a world in which artificial consciousness meets human desire.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
+    "rating": 4.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Django Unchained",
+    "type": "MOVIE",
+    "genre": "Western",
+    "releaseYear": 2012,
+    "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Narcos",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2015,
+    "description": "Chronicles the rise of drug kingpin Pablo Escobar and the Medellin Cartel's reign in Colombia.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Joker",
+    "type": "MOVIE",
+    "genre": "Drama",
+    "releaseYear": 2019,
+    "description": "In Gotham City, mentally troubled comedian Arthur Fleck embarks on a downward spiral of revolution and crime.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "rating": 4.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "True Detective",
+    "type": "SERIES",
+    "genre": "Mystery",
+    "releaseYear": 2014,
+    "description": "Seasonal anthology series in which police investigations unearth personal and professional secrets.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Whiplash",
+    "type": "MOVIE",
+    "genre": "Drama",
+    "releaseYear": 2014,
+    "description": "A promising young drummer enrolls at a cutthroat music conservatory where his dreams are mentored by an instructor who will stop at nothing.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Vikings",
+    "type": "SERIES",
+    "genre": "Action",
+    "releaseYear": 2013,
+    "description": "Vikings transports us to the brutal world of Ragnar Lothbrok, a Viking warrior and farmer who yearns to explore the ocean.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg",
+    "rating": 4.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "The Green Mile",
+    "type": "MOVIE",
+    "genre": "Drama",
+    "releaseYear": 1999,
+    "description": "The lives of guards on Death Row are affected by one of their charges: a black man accused of child murder who has a mysterious gift.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/velWPhVMQeQKcxggNEU8YmIo52R.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Better Call Saul",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2015,
+    "description": "The trials and tribulations of criminal lawyer Jimmy McGill in the time before he established his strip-mall law office in Albuquerque.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+    "rating": 4.5,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Seven",
+    "type": "MOVIE",
+    "genre": "Thriller",
+    "releaseYear": 1995,
+    "description": "Two detectives hunt a serial killer who uses the seven deadly sins as his motives.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/6yoghtyTpznpBik8EngEmJskVUO.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Boys",
+    "type": "SERIES",
+    "genre": "Action",
+    "releaseYear": 2019,
+    "description": "A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/stTEycfG9928HYGEISBFaG1ngjM.jpg",
+    "rating": 4.5,
+    "status": "WATCHING"
+  },
+  {
+    "title": "Saving Private Ryan",
+    "type": "MOVIE",
+    "genre": "War",
+    "releaseYear": 1998,
+    "description": "Following D-Day, a U.S. Army captain and his squad venture behind enemy lines to retrieve a paratrooper.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uqx37cleRZwR1BCLJVxUgzh3nWJ.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Ozark",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2017,
+    "description": "A financial advisor drags his family to the Ozarks after a money-laundering scheme goes wrong.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/m73QU7qxZpdNleHjNxw7T1kjzIF.jpg",
+    "rating": 4.0,
+    "status": "WATCHLIST"
+  },
+  {
+    "title": "Shutter Island",
+    "type": "MOVIE",
+    "genre": "Thriller",
+    "releaseYear": 2010,
+    "description": "A U.S. Marshal investigates the disappearance of a murderer who escaped from a hospital for the criminally insane.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/4GDy0PHYX3VRXUtwK5ysFbg3kEx.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Money Heist",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2017,
+    "description": "A criminal mastermind plans to pull off the biggest heist in recorded history - to print billions of euros in the Royal Mint of Spain.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+    "rating": 4.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "The Prestige",
+    "type": "MOVIE",
+    "genre": "Mystery",
+    "releaseYear": 2006,
+    "description": "After a tragic accident, two stage magicians engage in a battle to create the ultimate illusion while sacrificing everything.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/tRNlZbgNCNOpLpbPEz5L8G8A0JN.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Chernobyl",
+    "type": "SERIES",
+    "genre": "Drama",
+    "releaseYear": 2019,
+    "description": "In April 1986, an explosion at the Chernobyl nuclear power plant becomes one of the world's worst man-made catastrophes.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+    "rating": 5.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Departed",
+    "type": "MOVIE",
+    "genre": "Crime",
+    "releaseYear": 2006,
+    "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in Boston.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Haunting of Hill House",
+    "type": "SERIES",
+    "genre": "Horror",
+    "releaseYear": 2018,
+    "description": "Flashing between past and present, a fractured family confronts haunting memories of their old home.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/38PkhBGRQtmVx2drvPik3F42qHO.jpg",
+    "rating": 4.0,
+    "status": "WATCHLIST"
+  },
+  {
+    "title": "Léon: The Professional",
+    "type": "MOVIE",
+    "genre": "Action",
+    "releaseYear": 1994,
+    "description": "A professional assassin reluctantly takes a 12-year-old girl under his wing after her family is murdered.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/yI6X2cCM5YPJtxMhUd3dPGqDAhw.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "Mindhunter",
+    "type": "SERIES",
+    "genre": "Crime",
+    "releaseYear": 2017,
+    "description": "In the late 1970s, two FBI agents expand criminal science by delving into the psychology of murder.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/oKt4J3TFjWirVwBqoHyIvv5IImd.jpg",
+    "rating": 4.5,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "type": "MOVIE",
+    "genre": "Biography",
+    "releaseYear": 2013,
+    "description": "Based on the true story of Jordan Belfort's rise to wealth and corruption as a stockbroker in the 1990s.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/34m2tygAYBGqA9MXKhRDtzYd4MrX.jpg",
+    "rating": 4.0,
+    "status": "FINISHED"
+  },
+  {
+    "title": "The Last of Us",
+    "type": "SERIES",
+    "genre": "Drama",
+    "releaseYear": 2023,
+    "description": "Twenty years after a fungal outbreak ravages the planet, survivors Joel and Ellie embark on a brutal journey across America.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg",
+    "rating": 5.0,
+    "status": "WATCHING"
+  },
+  {
+    "title": "A Beautiful Mind",
+    "type": "MOVIE",
+    "genre": "Biography",
+    "releaseYear": 2001,
+    "description": "After John Nash, a brilliant mathematician, accepts secret work in cryptography, his life takes a turn for the worse.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/zwzWCmH72OSC9NA0ipoqw5Zjya8.jpg",
+    "rating": 4.0,
+    "status": "FINISHED"
+  }
+]
