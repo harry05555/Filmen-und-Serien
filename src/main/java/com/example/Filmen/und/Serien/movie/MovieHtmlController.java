@@ -23,6 +23,23 @@ public class MovieHtmlController {
         return "movies/index";   // templates/movies/index.html
     }
 
+    @GetMapping("/{id}/status")
+    public String statusPage(@PathVariable Long id, Model model) {
+        model.addAttribute("movie", service.getById(id));
+        return "movies/status-wechseln";
+    }
+
+    @PostMapping("/{id}/update-status")
+    public String updateStatus(@PathVariable Long id,
+                               @RequestParam MovieStatus status) {
+
+        Movie movie = service.getById(id);
+        movie.setStatus(status);
+        service.save(movie);
+
+        return "redirect:/";
+    }
+
     @GetMapping("/{id}")
     public String details(@PathVariable Long id, Model model) {
         model.addAttribute("movie", service.getById(id));
@@ -56,7 +73,7 @@ public class MovieHtmlController {
     }
 
     @PostMapping("/{id}/next-status")
-    public String nextStatus(@PathVariable Long id) {
+    public String I(@PathVariable Long id) {
         Movie m = service.getById(id);
 
         switch (m.getStatus()) {
