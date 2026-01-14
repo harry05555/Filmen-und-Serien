@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Status ändern</title>
+
+    <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: #0b0c0f;
+            color: #ffffff;
+        }
+        .card-dark {
+            background: #141518;
+            border-radius: 16px;
+             color: #ffffff;
+        }
+    </style>
+</head>
+
+<body class="container py-5">
+
+<a href="/" class="btn btn-outline-light btn-sm mb-3">← Zur Übersicht</a>
+
+<div class="card card-dark p-4">
+
+    <h2 class="mb-3" th:text="${movie.title}">Titel</h2>
+
+    <p>
+        <strong>Aktueller Status:</strong>
+        <span class="badge bg-secondary" th:text="${movie.status}">STATUS</span>
+    </p>
+
+    <hr>
+
+    <h5>Status ändern</h5>
+
+    <form th:action="@{'/' + ${movie.id} + '/update-status'}"
+          method="post">
+
+        <div class="mb-3">
+            <label class="form-label">Neuer Status</label>
+            <select class="form-select" name="status" required>
+                <option value="WATCHLIST"
+                        th:selected="${movie.status == 'WATCHLIST'}">
+                    Watchlist
+                </option>
+                <option value="WATCHING"
+                        th:selected="${movie.status == 'WATCHING'}">
+                    Watching
+                </option>
+                <option value="FINISHED"
+                        th:selected="${movie.status == 'FINISHED'}">
+                    Finished
+                </option>
+            </select>
+        </div>
+
+        <button class="btn btn-success">
+            Status speichern
+        </button>
+
+        <a th:href="@{'/'}"
+           class="btn btn-outline-secondary ms-2">
+            Abbrechen
+        </a>
+    </form>
+
+</div>
+
+</body>
+</html>
