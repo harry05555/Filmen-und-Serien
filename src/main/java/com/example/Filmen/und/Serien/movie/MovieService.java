@@ -8,6 +8,10 @@ public class MovieService {
 
     private final MovieRepository repo;
 
+    public List<Movie> getByTitleContaining(String title) {
+        return repo.findByTitleContainingIgnoreCase(title);
+    }
+
     public MovieService(MovieRepository repo) {
         this.repo = repo;
     }

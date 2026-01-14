@@ -4,6 +4,8 @@ import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.ui.Model;
 
+import java.util.List;
+
 import static com.example.Filmen.und.Serien.movie.MovieStatus.WATCHING;
 import static com.example.Filmen.und.Serien.movie.MovieStatus.WATCHLIST;
 
@@ -15,6 +17,22 @@ public class MovieHtmlController {
 
     public MovieHtmlController(MovieService service) {
         this.service = service;
+    }
+
+    @GetMapping("/search")
+    public String listAll(@RequestParam(value = "search", required = false) String search, Model model) {
+        List<Movie> movies;
+
+        if (search != null && !search.isEmpty()) {
+            movies = service.getByTitleContaining(search); // Service-Methode
+        } else {
+            movies = service.getAll();
+        }
+
+        model.addAttribute("movies", movies);
+        model.addAttribute("search", search); // damit th:value funktioniert
+
+        return "movies/index";
     }
 
     @GetMapping
