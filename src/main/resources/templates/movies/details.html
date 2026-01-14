@@ -16,6 +16,7 @@
         .card-dark {
             background: #141518;
             border-radius: 16px;
+            color: #ffffff;
         }
         .poster-lg {
             width: 100%;
@@ -82,8 +83,8 @@
             </div>
 
             <form class="mt-3"
-                  th:action="@{'/movies/' + ${movie.id} + '/next-status'}"
-                  method="post">
+                  th:action="@{'/' + ${movie.id} + '/status'}"
+                  method="get">
                 <button class="btn btn-outline-light">
                     Status wechseln
                 </button>
